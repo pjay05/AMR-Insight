@@ -1,0 +1,27 @@
+AMR INSIGHT - FINAL ANALYTICAL REPORT
+====================================
+
+Total clinical records: 10
+Resistant records: 6
+Overall resistance rate: 60.0%
+
+Most common bacteria: Escherichia coli
+Number of cases: 3
+
+Most resistant bacteria: Escherichia coli
+Resistant cases: 2
+
+Sample type trend:
+- Urine: 3
+- Blood: 3
+- Wound: 2
+- Sputum: 2
+
+Gender-wise infection trend:
+- Female: 5
+- Male: 5
+
+Interpretation:
+This report analyzes antibiotic resistance patterns from clinical microbiology-style data.
+It identifies common bacteria, resistance burden, resistant organisms, and infection trends.
+The dataset shows a high antibiotic resistance burden.

@@ -1,0 +1,11 @@
+patient_id,age,gender,bacteria,sample_type,antibiotic,result
+P001,45,Female,Escherichia coli,Urine,Ciprofloxacin,Resistant
+P002,60,Male,Klebsiella pneumoniae,Blood,Meropenem,Sensitive
+P003,35,Female,Staphylococcus aureus,Wound,Penicillin,Resistant
+P004,50,Male,Escherichia coli,Urine,Nitrofurantoin,Sensitive
+P005,28,Female,Pseudomonas aeruginosa,Sputum,Ceftazidime,Resistant
+P006,70,Male,Klebsiella pneumoniae,Blood,Ceftriaxone,Resistant
+P007,42,Female,Staphylococcus aureus,Wound,Vancomycin,Sensitive
+P008,55,Male,Acinetobacter baumannii,Sputum,Meropenem,Resistant
+P009,31,Female,Escherichia coli,Urine,Cefixime,Resistant
+P010,65,Male,Pseudomonas aeruginosa,Blood,Piperacillin,Intermediate
